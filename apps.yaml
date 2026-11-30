@@ -1,7 +1,1 @@
-blitzmods_wrapper:
-  git: https://github.com/DorianX3D/KH511
-  name: "BlitzMods Wrapper"
-  description: |
-    Probador web de BlitzMods.
-  categories:
-    - Internet
+# Apps se agregan como APKs en fdroid/repo/ y el workflow genera los metadatos.
