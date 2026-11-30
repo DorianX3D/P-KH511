@@ -2,7 +2,7 @@ name: Generate F-Droid repo
 
 on:
   push:
-    branches: [ main ]
+    branches: [ update ]
   workflow_dispatch:
   # Sent by an app's release workflow, so a new release shows up at once.
   repository_dispatch:
